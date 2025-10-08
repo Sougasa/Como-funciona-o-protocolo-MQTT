@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Componentes do MQTT</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+  <h1>Componentes do Protocolo MQTT</h1>
+</header>
+
+<main>
+
+  <section>
+    <h2><span class="emoji">🧩</span>Broker</h2>
+    <p>
+      O <strong>broker</strong> é o servidor central responsável por receber, filtrar, encaminhar e distribuir mensagens entre os dispositivos (clientes).
+      Ele gerencia toda a comunicação no sistema MQTT. Os <strong>publishers</strong> enviam mensagens ao broker, e ele entrega aos <strong>subscribers</strong> interessados.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="emoji">📤</span>Publisher</h2>
+    <p>
+      O <strong>publisher</strong> é o cliente que envia mensagens para o broker. Ele publica dados em um tópico específico.
+      <br>
+      <strong>Exemplo:</strong> Um sensor de temperatura que envia leituras para o tópico <code>casa/sala/temperatura</code>.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="emoji">📥</span>Subscriber</h2>
+    <p>
+      O <strong>subscriber</strong> é o cliente que recebe mensagens do broker. Ele se inscreve em um ou mais tópicos e recebe tudo que for publicado neles.
+      <br>
+      <strong>Exemplo:</strong> Um app no celular que se inscreve no tópico <code>casa/sala/temperatura</code> para exibir a temperatura em tempo real.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="emoji">🗂️</span>Tópicos</h2>
+    <p>
+      Os <strong>tópicos</strong> são como endereços ou canais usados para organizar as mensagens no MQTT.
+      Funcionam como caminhos hierárquicos, por exemplo: <code>casa/sala/temperatura</code>.
+      <br>
+      Os subscribers escolhem quais tópicos querem seguir para receber apenas as mensagens que lhes interessam.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="emoji">🎚️</span>QoS (Quality of Service)</h2>
+    <p>
+      O QoS define o nível de garantia de entrega das mensagens. Existem 3 níveis:
+    </p>
+    <ul>
+      <li><strong>QoS 0</strong> – <em>No mínimo uma vez (at most once)</em>: sem confirmação, mais rápido, mas pode haver perda.</li>
+      <li><strong>QoS 1</strong> – <em>Pelo menos uma vez (at least once)</em>: garante que a mensagem chegue, mas pode chegar duplicada.</li>
+      <li><strong>QoS 2</strong> – <em>Exatamente uma vez (exactly once)</em>: mais seguro, garante entrega única, mas é mais lento.</li>
+    </ul>
+  </section>
+
+      <a href="index.html">Voltar</a>
+</main>
+
+<footer>
+  &copy; 2025 - Explicação dos Componentes MQTT | Desenvolvido com fins educacionais
+</footer>
+
+</body>
+</html>

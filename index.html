@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Funciona o Protocolo MQTT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Como Funciona o Protocolo MQTT</h1>
+</header>
+
+<section>
+    <h2>📌 O que é o MQTT?</h2>
+    <p>
+        MQTT (Message Queuing Telemetry Transport) é um protocolo de mensagens leve, ideal para comunicações entre dispositivos de IoT (Internet das Coisas), como sensores, atuadores e sistemas embarcados.
+    </p>
+
+    <h2>🔧 Arquitetura do MQTT</h2>
+    <p>O MQTT funciona baseado no modelo <strong>publish/subscribe</strong>, onde:</p>
+    <ul>
+        <li><strong>Publicadores</strong> enviam mensagens para um tópico.</li>
+        <li><strong>Assinantes</strong> recebem mensagens dos tópicos que assinam.</li>
+        <li>O <strong>broker</strong> é o servidor que gerencia a comunicação.</li>
+    </ul>
+
+    <h2>📡 Como funciona?</h2>
+    <ol>
+        <li>Um cliente se conecta ao <strong>broker MQTT</strong>.</li>
+        <li>O cliente pode <strong>publicar</strong> mensagens em um tópico, como <code>casa/sala/temperatura</code>.</li>
+        <li>Outros clientes podem <strong>assinar</strong> esse tópico para receber mensagens.</li>
+        <li>O broker envia a mensagem publicada para todos os assinantes daquele tópico.</li>
+    </ol>
+
+    <h2>📂 Exemplo de estrutura de tópicos</h2>
+    <pre>
+casa/
+ ├── sala/
+ │    └── temperatura
+ └── cozinha/
+      └── umidade
+    </pre>
+
+    <h2>⚙️ Qualidade de Serviço (QoS)</h2>
+    <ul>
+        <li><strong>QoS 0:</strong> Mensagem enviada uma vez (sem confirmação).</li>
+        <li><strong>QoS 1:</strong> Mensagem enviada pelo menos uma vez.</li>
+        <li><strong>QoS 2:</strong> Mensagem entregue apenas uma vez (sem duplicações).</li>
+    </ul>
+
+    <h2>🎯 Vantagens</h2>
+    <ul>
+        <li>Baixo consumo de banda e energia.</li>
+        <li>Ideal para redes com conexões instáveis.</li>
+        <li>Fácil de implementar.</li>
+        <li>Alta escalabilidade.</li>
+    </ul>
+
+    <h2>📺 Vídeo Explicativo</h2>
+    <p>Veja abaixo um vídeo para entender visualmente como o MQTT funciona:</p>
+    
+    <div class="video-container">
+        <iframe src="video.mp4" title="Como funciona o protocolo MQTT" allowfullscreen></iframe>
+    </div>
+    <br>
+    <br>
+    <a href="topicos.html">Acesse o link dos tópicos do protocolo MQTT</a>
+
+</section>
+
+<footer>
+    &copy; 2025 - Site educativo sobre o Protocolo MQTT | Desenvolvido para fins didáticos
+</footer>
+
+</body>
+</html>
